@@ -40,7 +40,7 @@
 class RohitAgarwal:
     def __init__(self):
         self.name       = "Rohit Agarwal"
-        self.role       = "Full-Stack Developer & AI Builder"
+        self.role       = "Software Developer & AI Builder"
         self.university = "VIT Bhopal — CSE (Cyber Security) '26"
         self.location   = "Durgapur, West Bengal 🇮🇳"
         self.email      = "7407rohitagarwal@gmail.com"
